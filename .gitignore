@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# next.js
+frontend/.next/
+frontend/out/
+
+# build
+frontend/.vercel/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
